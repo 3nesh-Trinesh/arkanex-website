@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08271f">
+  <meta name="description" content="Arkanex — Innovate. Develop. Succeed. A new digital experience is coming soon.">
+  <title>Arkanex | Innovate. Develop. Succeed.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <div class="hero-image" role="img" aria-label="Scientist conducting research in a modern laboratory"></div>
+    <div class="hero-shade"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Arkanex home">
+        <span class="brand-name">ARKANEX<span class="brand-leaf" aria-hidden="true"></span></span>
+        <span class="tagline">INNOVATE. DEVELOP. SUCCEED.</span>
+      </a>
+      <span class="header-note"><span class="status-dot"></span> A new chapter is taking shape</span>
+    </header>
+
+    <section class="hero-content" aria-labelledby="hero-title">
+      <div class="eyebrow"><span></span> A WORK IN PROGRESS</div>
+      <h1 id="hero-title">Something New<br>Is <em>Taking Shape.</em></h1>
+      <p class="intro">Our website is currently under development.</p>
+      <p class="supporting"><span class="gold-line"></span>A new digital experience is coming soon.</p>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-item"><span class="line-icon">01</span><span>Research</span></div>
+      <span class="footer-divider"></span>
+      <div class="footer-item"><span class="line-icon">02</span><span>Development</span></div>
+      <span class="footer-divider"></span>
+      <div class="footer-item"><span class="line-icon">03</span><span>Innovation</span></div>
+      <p class="copyright">© <span id="year"></span> Arkanex. All rights reserved.</p>
+    </footer>
+  </main>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
