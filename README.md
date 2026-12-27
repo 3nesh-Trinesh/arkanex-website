@@ -1,25 +1,24 @@
-# Arkanex Coming Soon Website
+# Arkanex Innovations – Website v1
 
-A responsive, single-page website for Arkanex.
+A five-page responsive static website prepared for GitHub Pages.
 
-## Files
-- `index.html` — page content and metadata
-- `styles.css` — responsive styling
-- `assets/arkanex-lab-hero.png` — selected laboratory hero image
+## Pages
+- `index.html` – Home
+- `about.html` – About
+- `technology.html` – Technology
+- `team.html` – Team
+- `contact.html` – Contact
 
 ## Preview locally
-Open `index.html` in a browser.
+Open `index.html` in a browser, or run a local static server from this folder:
+`python3 -m http.server 8000`
 
-## Publish with GitHub Pages
-1. Create a GitHub repository, for example `arkanex-website`.
-2. Upload `index.html`, `styles.css`, and the `assets` folder to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. GitHub Pages will provide a temporary `github.io` address.
+## Deploy to GitHub Pages
+Upload the contents of this folder to the root of the existing `arkanex-website` repository, preserving the `assets`, `css`, and `js` folders. Commit to `main`. GitHub Pages is already configured to publish from the root of `main`.
 
-## Connect the GoDaddy domain later
-After GitHub Pages is live, add `arkanex.in` under **Settings → Pages → Custom domain**.
-Then configure the DNS records in GoDaddy using the exact records GitHub Pages displays in its documentation/settings. DNS changes can take time to propagate.
-
-The page is currently a static landing page. An email enquiry form can be added in a later phase with a form service or backend.
+## Important before public launch
+- The three images in `assets/` are AI-generated sample images, not actual Arkanex staff or facilities.
+- Team cards use initials until approved staff portraits are supplied.
+- The contact form currently prepares an email using the visitor's email application. It does not send directly from the website. Connect and test a form-processing provider before advertising it as an online form.
+- Review all company claims, legal notices and privacy policy with the company before publication.
+- Replace sample images with approved originals when available.
